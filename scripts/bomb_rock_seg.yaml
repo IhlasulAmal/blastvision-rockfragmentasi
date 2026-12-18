@@ -1,0 +1,7 @@
+# BOMB transfer-learning dataset configuration
+path: E:/01_Projects/Bom/CV/hf_rock_segmentation
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: rock

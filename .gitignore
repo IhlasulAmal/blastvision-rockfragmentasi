@@ -1,0 +1,35 @@
+# Python / Virtualenv
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large Datasets & Raw Media
+data/
+mendeley_dataset/
+hf_rock_segmentation/
+*.zip
+*.tar.gz
+*.7z
+*.npy
+*.npz
+*.avi
+*.mp4
+*.mov
+
+# Large Pretrained Checkpoints & Training Epoch Dumps
+external/
+runs/
+*.pth
+epoch*.pt
+yolo11n-seg.pt
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
