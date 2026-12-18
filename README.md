@@ -51,4 +51,4 @@ python scripts/blastvision_video_app.py --help
 
 - **Model Final YOLO26n-Seg:** tersedia langsung di `weights/yolo26n_seg_rock_best.pt` (siap pakai untuk inferensi).
 - **Model Pretrained SAM (opsional untuk `bomb_cv/sam_fragmentation.py`):** unduh checkpoint resmi Meta AI `sam_vit_b_01ec64.pth` dari [Segment Anything (Meta AI)](https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth) dan simpan di `external/models/sam_vit_b_01ec64.pth`.
-- **Dataset, Hasil Eksperimen, & Dokumen Paper:** disimpan di Google Drive proyek BOMB (`Data & Backup` di folder Google Drive proyek).
+- **Dataset, Hasil Eksperimen, & Dokumen Paper:** disimpan di Google Drive proyek BOMB ([Data & Backup (2026-12)](https://drive.google.com/drive/folders/1kPOUl27hh5o3Qz2FFWpHlN6fTTpvFbXg)).
